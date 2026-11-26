@@ -1,1 +1,1 @@
-# adventureworks-hr-sales-powerbi
+# aw-hr-sales-powerbi
