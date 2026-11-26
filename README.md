@@ -44,8 +44,7 @@ The landing page introduces the portal and links to the Overview and Performance
 
 A summary of sales, profit, targets, headcount, orders, commissions, and bonuses.
 
-<img width="1304" height="737" alt="Screenshot 2026-07-18 193056" src="https://github.com/user-attachments/assets/360b25f0-1f73-4d02-9187-f7d7b7102bd7" />
-
+<img width="1299" height="729" alt="Screenshot 2026-07-18 193033" src="https://github.com/user-attachments/assets/1b4e625c-83a6-4178-bdf5-14987045ed29" />
 ### Overview 2 — Sales Trends & Employee Leave
 
 Yearly sales trends alongside vacation and sick leave metrics, with a weekday and weekend filter.
@@ -56,7 +55,7 @@ Yearly sales trends alongside vacation and sick leave metrics, with a weekday an
 
 Monthly salary and work hours alongside order counts by employee and a breakdown by order value category.
 
-<img width="1302" height="732" alt="Screenshot 2026-07-18 193135" src="https://github.com/user-attachments/assets/ea4be014-a306-4a0c-b97d-52de806c9db2" />
+<img width="1300" height="727" alt="Screenshot 2026-07-18 193111" src="https://github.com/user-attachments/assets/84a84e97-cdfd-439b-9bc5-57dbe53ae3c0" />
 
 ### Salesperson Performance
 
